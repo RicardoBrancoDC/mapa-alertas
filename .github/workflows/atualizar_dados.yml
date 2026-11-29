@@ -76,10 +76,6 @@ jobs:
             data/cemaden_pluvio_estacoes.geojson \
             data/idap_ativos.geojson \
             data/idap_inativos.geojson \
-            data/cemaden_estados.geojson \
-            data/cemaden_municipios.geojson \
-            data/cemaden_municipios_icones.geojson \
-            data/cemaden_status.json \
             data/sgb_estacoes.geojson \
             data/inmet_alertas.geojson \
             data/inmet_status.json \
